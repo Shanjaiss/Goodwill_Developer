@@ -1,0 +1,136 @@
+/* ArrowAlert Css */
+.alert-errorMsg {
+  margin-bottom: 10px;
+  color: #a94442 !important;
+  background-color: #f2dede !important;
+  padding: 10px;
+}
+
+.alert-errorMsg .ant-alert-message,
+.alert-errorMsg .ant-alert-description {
+  color: #a94442 !important;
+}
+
+/* Login CSS */
+.login-button {
+  margin-top: 36px;
+  margin-bottom: 24px;
+}
+
+/* Loader Css */
+.loader {
+  position: fixed;
+  z-index: 13;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+.custom-spin .ant-spin-dot {
+  font-size: 40px;
+}
+
+/* AppLayout Css */
+.logo {
+  height: 60px;
+  width: auto;
+  cursor: pointer;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 904;
+  padding: 0 40px 0 20px;
+  background-color: #ffff;
+  border-bottom: 1px solid #ddd;
+  height: 64px;
+  box-shadow: -3px 1px 3px rgba(0, 0, 0, 0.3);
+  margin-bottom: 30px;
+}
+
+.navbar .ant-menu-item-selected,
+.navbar .ant-menu-item-active {
+  background-color: transparent !important;
+}
+
+.navbar .ant-menu-item-selected,
+.navbar .ant-menu-item-selected a,
+.navbar .ant-menu-item-selected .anticon,
+.navbar .ant-menu-item-selected .ant-menu-title-content {
+  color: #123c94 !important;
+}
+
+.navbar .ant-menu-item::after,
+.navbar .ant-menu-item-selected::after,
+.navbar .ant-menu-item-active::after {
+  border-bottom: none !important;
+  border-width: 0 !important;
+  content: none !important;
+}
+
+.footer-parah {
+  font-size: 11px;
+  margin: 0px 0px 25px;
+  justify-content: center;
+}
+
+/* Menu */
+.navbar {
+  background: transparent !important;
+  font-size: 14px;
+  border-bottom: none !important;
+  flex: 1;
+}
+
+/* Menu Items */
+.navbar .ant-menu-item {
+  padding: 0 30px !important;
+  font-size: 14px;
+}
+
+/* Edit app */
+
+.apikey-button {
+  margin: 0px 0px 10px !important;
+}
+
+/* Delete App Modal */
+.generateModal-header {
+  background-color: #152c74;
+  padding: 15px;
+  cursor: move;
+}
+
+.generate-signal-modal .ant-modal-body {
+  padding: 15px;
+}
+
+.generateModal-footer {
+  display: flex;
+  gap: 10px;
+  justify-content: end;
+  padding-right: 10px;
+}
+
+.generateModal-title {
+  color: #ffff;
+}
+
+.generate-signal-modal .ant-modal-content {
+  padding-top: 0;
+  padding-left: 0;
+  padding-right: 0;
+  overflow: hidden;
+}
+
+.generate-signal-modal .ant-modal-body {
+  overflow-y: auto;
+  padding-right: 16px;
+  flex: 1;
+  margin-bottom: 10px;
+}
